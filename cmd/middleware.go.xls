@@ -1,0 +1,17 @@
+package main
+
+import "github.com/gin-gonic/gin"
+
+type Data struct {
+	count     int
+	isBlocked bool
+}
+
+var user map[string]*Data = make(map[string]*Data)
+
+func middleware() gin.HandlerFunc {
+	return func(c *gin.Context) {
+		ip := c.ClientIP()
+
+	}
+}

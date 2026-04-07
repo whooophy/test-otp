@@ -1,0 +1,17 @@
+{
+  "app_port": "8080",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "user": "postgres",
+    "password": "postgres",
+    "dbname": "otp",
+    "ssl_mode": "disable",
+    "max_idle_conns": 10,
+    "max_open_conns": 100
+  },
+  "otp": {
+    "timeout_minutes": 2,
+    "code_length": 6
+  }
+}
